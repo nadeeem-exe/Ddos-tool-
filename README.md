@@ -1,5 +1,21 @@
 # Ddos-tool-
 
+
+╔══════════════════════════════════════════════════════════════════╗
+║  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  ║
+║                                                                  ║
+║      ⚡  C Y B E R   T H R E A T   ⚡                             ║
+║                                                                  ║
+║           ░▒▓  D D o S   A T T A C K  ▓▒░                        ║
+║                                                                  ║
+║     Overload • Flood • Disrupt • Deny                            ║
+║                                                                  ║
+║     ⚠  Defend the Network  •  Monitor Traffic  •  Stay Ready  ⚠  ║
+║                                                                  ║
+║  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+
 Asynchronous Orchestration: The script uses asyncio to manage multiple attack streams concurrently. This allows a single process to generate high volumes of traffic without blocking on I/O.
 Protocol Specifics:
 UDP: Uses sendto for fire-and-forget packets. It randomizes payload sizes and occasionally targets different ports to simulate a more organic flood.
