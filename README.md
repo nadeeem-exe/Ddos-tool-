@@ -1,19 +1,16 @@
 # Ddos-tool-
 
 
-╔══════════════════════════════════════════════════════════════════╗
-║  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  ║
-║                                                                  ║
-║      ⚡  C Y B E R   T H R E A T   ⚡                             ║
-║                                                                  ║
-║           ░▒▓  D D o S   A T T A C K  ▓▒░                        ║
-║                                                                  ║
-║     Overload • Flood • Disrupt • Deny                            ║
-║                                                                  ║
-║     ⚠  Defend the Network  •  Monitor Traffic  •  Stay Ready  ⚠  ║
-║                                                                  ║
-║  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  ║
-╚══════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║     ⚠  D D o S   A T T A C K   ⚠                        ║
+║                                                          ║
+║   Distributed Denial of Service                          ║
+║   Overwhelming systems • Disrupting availability         ║
+║                                                          ║
+║   Protect • Monitor • Mitigate                           ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
 
 
 Asynchronous Orchestration: The script uses asyncio to manage multiple attack streams concurrently. This allows a single process to generate high volumes of traffic without blocking on I/O.
