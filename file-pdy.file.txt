@@ -1,0 +1,17 @@
+# 1. Clone your new empty repository
+git clone https://github.com/nadeeem-exe/ddos-toolkit.git
+cd ddos-toolkit
+
+# 2. Save the script from the previous message into this directory
+# (You can copy-paste it into a file named ddos_simulator.py)
+# Or, if you already have it, move it here:
+# mv /path/to/your/ddos_simulator.py .
+
+# 3. Stage the file
+git add ddos_simulator.py
+
+# 4. Create a commit
+git commit -m "Add modular DDoS simulation script with UDP, TCP, HTTP, and ICMP support"
+
+# 5. Push to GitHub
+git push origin main
